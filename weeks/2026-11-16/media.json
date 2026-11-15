@@ -1,0 +1,157 @@
+{
+  "p1": {
+    "version": 1,
+    "type": "carousel",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p1-v1-1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p1-v1-1.png",
+        "alt": "Title slide: Three habits that quietly cost you. A king of clubs and jack of diamonds below it, with the line 'All of them happen before the flop.'",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p1-v1-1.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p1-v1-2.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p1-v1-2.png",
+        "alt": "Slide listing three preflop habits to stop: limping in first, calling a lot from the small blind, and opening pretty offsuit hands like king-jack offsuit from early position.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p1-v1-2.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p1-v1-3.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p1-v1-3.png",
+        "alt": "Closing slide with the Stackd logo: Drill the spots that cost you. Preflop trainer in Stackd. Coming soon to the App Store, stackdpoker.app.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p1-v1-3.jpg"
+      }
+    ]
+  },
+  "p2": {
+    "version": 1,
+    "type": "reel",
+    "files": [
+      {
+        "kind": "video",
+        "path": "ig/2026-11-16/2026-11-16-p2-v1-reel.mp4",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p2-v1-reel.mp4",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p2-v1-reel.mp4"
+      }
+    ],
+    "cover": {
+      "path": "ig/2026-11-16/2026-11-16-p2-v1-cover.png",
+      "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p2-v1-cover.png",
+      "preview": "weeks/2026-11-16/.preview/2026-11-16-p2-v1-cover.jpg"
+    }
+  },
+  "p3": {
+    "version": 1,
+    "type": "carousel",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p3-v1-1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p3-v1-1.png",
+        "alt": "Title slide: Everyone says they're up. Settle it. A friends-only feed and monthly leaderboards.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p3-v1-1.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p3-v1-2.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p3-v1-2.png",
+        "alt": "Screenshot of the Stackd Friends feed: friends' live sessions with results and hourly, training streaks, and emoji reactions.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p3-v1-2.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p3-v1-3.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p3-v1-3.png",
+        "alt": "Screenshot of the Share this session screen in Stackd: a session result sticker over a photo, with buy-in and location hidden by default.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p3-v1-3.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p3-v1-4.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p3-v1-4.png",
+        "alt": "Slide reading: You choose who sees what. All friends, close friends or no one. Your bankroll total is never shared.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p3-v1-4.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p3-v1-5.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p3-v1-5.png",
+        "alt": "Closing slide with the Stackd logo: Settle who's up, on the leaderboard. Monthly leaderboards with friends. Coming soon to the App Store.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p3-v1-5.jpg"
+      }
+    ]
+  },
+  "p4": {
+    "version": 1,
+    "type": "carousel",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p4-v1-1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p4-v1-1.png",
+        "alt": "Title slide: Your hourly is lying to you. It only counts what you remember.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p4-v1-1.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p4-v1-2.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p4-v1-2.png",
+        "alt": "Slide listing three things your hourly forgets: tips, the cost of playing like gas, parking and food, and the bad sessions you skip writing down.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p4-v1-2.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p4-v1-3.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p4-v1-3.png",
+        "alt": "Closing slide with the Stackd logo: Know your real hourly. Stackd keeps tips and expenses separate from results. Coming soon to the App Store.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p4-v1-3.jpg"
+      }
+    ]
+  },
+  "p5": {
+    "version": 1,
+    "type": "single",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p5-v1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p5-v1.png",
+        "alt": "Meme graphic: Me after folding seven-two: 'I knew that flop was coming.' A seven of hearts and two of clubs below it, with the line 'It was still a fold.'",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p5-v1.jpg"
+      }
+    ]
+  },
+  "p6": {
+    "version": 1,
+    "type": "reel",
+    "files": [
+      {
+        "kind": "video",
+        "path": "ig/2026-11-16/2026-11-16-p6-v1-reel.mp4",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p6-v1-reel.mp4",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p6-v1-reel.mp4"
+      }
+    ],
+    "cover": {
+      "path": "ig/2026-11-16/2026-11-16-p6-v1-cover.png",
+      "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p6-v1-cover.png",
+      "preview": "weeks/2026-11-16/.preview/2026-11-16-p6-v1-cover.jpg"
+    }
+  },
+  "p7": {
+    "version": 1,
+    "type": "single",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-16/2026-11-16-p7-v1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-16/2026-11-16-p7-v1.png",
+        "alt": "Poll graphic: What's your biggest leak? Options: A tilting after a bad beat, B playing way too long, C calling too much preflop, D not tracking results.",
+        "preview": "weeks/2026-11-16/.preview/2026-11-16-p7-v1.jpg"
+      }
+    ]
+  }
+}

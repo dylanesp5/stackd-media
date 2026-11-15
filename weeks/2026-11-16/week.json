@@ -1,0 +1,320 @@
+{
+  "week": "2026-11-16",
+  "posts": [
+    {
+      "id": "p1",
+      "category": "education",
+      "audience": "Newer cash-game players who limp and call too much preflop",
+      "format": "carousel",
+      "dueAt": "2026-11-16T19:00:00-05:00",
+      "hook": "Three preflop habits that quietly cost the most.",
+      "caption": "Three preflop habits that quietly cost the most.\n\n1. Limping in first. When it folds to you, a common starting point is raise or fold.\n2. Calling a lot from the small blind. You're out of position against everyone, so many players 3-bet or fold more there.\n3. Opening pretty offsuit hands early. KJ offsuit under the gun runs into the hands that beat it.\n\nSave this, and comment which one you're fixing first.\n\n#poker #pokerstrategy #preflop #cashgame",
+      "hashtags": [
+        "#poker",
+        "#pokerstrategy",
+        "#preflop",
+        "#cashgame"
+      ],
+      "cta": "Save this, and comment the habit you're fixing first",
+      "slides": [
+        {
+          "layout": "cover",
+          "kicker": "Preflop leaks",
+          "title": "Three habits that\n*quietly* cost you.",
+          "cards": [
+            "Kc",
+            "Jd"
+          ],
+          "sub": "All of them happen before the flop.",
+          "alt": "Title slide: Three habits that quietly cost you. A king of clubs and jack of diamonds below it, with the line 'All of them happen before the flop.'",
+          "titleSize": 90
+        },
+        {
+          "layout": "list",
+          "kicker": "Fix these first",
+          "title": "Stop doing\n*these three*",
+          "items": [
+            {
+              "title": "Limping in first",
+              "body": "When it folds to you, a common starting point is raise or fold."
+            },
+            {
+              "title": "Calling from the small blind",
+              "body": "Out of position against everyone. 3-bet or fold more often."
+            },
+            {
+              "title": "Pretty offsuit hands early",
+              "body": "KJ offsuit under the gun runs into the hands that beat it."
+            }
+          ],
+          "alt": "Slide listing three preflop habits to stop: limping in first, calling a lot from the small blind, and opening pretty offsuit hands like king-jack offsuit from early position."
+        },
+        {
+          "layout": "cta",
+          "title": "Drill the spots\nthat cost you.",
+          "body": "Preflop trainer in Stackd.\nComing soon to the App Store.",
+          "pill": "stackdpoker.app",
+          "alt": "Closing slide with the Stackd logo: Drill the spots that cost you. Preflop trainer in Stackd. Coming soon to the App Store, stackdpoker.app."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "category": "meme",
+      "audience": "Live players with friends who don't play",
+      "format": "reel",
+      "dueAt": "2026-11-17T19:30:00-05:00",
+      "hook": "\"How'd poker go?\" is never a short answer.",
+      "caption": "\"How'd poker go?\" is a yes or no question. We never answer it like one.\n\nSave the hand, replay it street by street, and send it to someone who actually wants to hear it. 😅\n\nTag the friend who gets every bad beat story.\n\n#poker #pokermemes #pokerlife #livepoker",
+      "hashtags": [
+        "#poker",
+        "#pokermemes",
+        "#pokerlife",
+        "#livepoker"
+      ],
+      "cta": "Tag a friend",
+      "coverAlt": "Text conversation: a friend asks how poker went and keeps asking if they won or lost, while the player keeps telling a hand story instead.",
+      "reel": {
+        "layout": "chat",
+        "kicker": "Every time",
+        "title": "How'd *poker* go?",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Friend",
+            "text": "How'd poker go?"
+          },
+          {
+            "from": "me",
+            "text": "So I have queens, UTG raises"
+          },
+          {
+            "from": "them",
+            "name": "Friend",
+            "text": "I asked how it went"
+          },
+          {
+            "from": "me",
+            "text": "Flop comes king high and"
+          },
+          {
+            "from": "them",
+            "name": "Friend",
+            "text": "Did you win or lose"
+          },
+          {
+            "from": "me",
+            "text": "That's not the point of the story"
+          }
+        ],
+        "outro": {
+          "title": "Save the hand.\n*Replay it* instead.",
+          "body": "Hand replays in Stackd · coming soon"
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "category": "feature",
+      "audience": "Players whose friends all play and all claim they're up",
+      "format": "carousel",
+      "dueAt": "2026-11-18T19:00:00-05:00",
+      "hook": "Everyone at the table says they're up. Friends in Stackd settles it.",
+      "caption": "Everyone says they're up. Friends in Stackd settles it.\n\nAdd friends by username or invite link. Sessions and training streaks show up in a friends-only feed, and monthly leaderboards rank profit, hourly, hours, streak and XP.\n\nYou choose who sees what: all friends, close friends or no one. Your bankroll total is never shared.\n\nComing soon to the App Store. Link in bio. Tag the friend who needs to be on your leaderboard.\n\n#poker #pokerapp #pokerlife #livepoker",
+      "hashtags": [
+        "#poker",
+        "#pokerapp",
+        "#pokerlife",
+        "#livepoker"
+      ],
+      "cta": "Tag a friend, follow for launch",
+      "slides": [
+        {
+          "layout": "statement",
+          "kicker": "Friends in Stackd",
+          "title": "Everyone says\nthey're up.\n*Settle it.*",
+          "body": "A friends-only feed and monthly leaderboards.",
+          "alt": "Title slide: Everyone says they're up. Settle it. A friends-only feed and monthly leaderboards."
+        },
+        {
+          "layout": "screenshot",
+          "kicker": "Friends only",
+          "title": "A feed of *your* table",
+          "screenshot": "friends",
+          "alt": "Screenshot of the Stackd Friends feed: friends' live sessions with results and hourly, training streaks, and emoji reactions."
+        },
+        {
+          "layout": "screenshot",
+          "kicker": "Share a session",
+          "title": "Share the *win*",
+          "screenshot": "share",
+          "alt": "Screenshot of the Share this session screen in Stackd: a session result sticker over a photo, with buy-in and location hidden by default."
+        },
+        {
+          "layout": "statement",
+          "kicker": "Your call",
+          "title": "You choose\n*who sees what.*",
+          "body": "All friends, close friends or no one.\nYour bankroll total is never shared.",
+          "alt": "Slide reading: You choose who sees what. All friends, close friends or no one. Your bankroll total is never shared."
+        },
+        {
+          "layout": "cta",
+          "title": "Settle who's up.\nOn the leaderboard.",
+          "body": "Monthly leaderboards with friends in Stackd.\nComing soon to the App Store.",
+          "alt": "Closing slide with the Stackd logo: Settle who's up, on the leaderboard. Monthly leaderboards with friends. Coming soon to the App Store."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "category": "bankroll",
+      "audience": "Live players who only count the money they bring home",
+      "format": "carousel",
+      "dueAt": "2026-11-19T19:00:00-05:00",
+      "hook": "Your hourly is lying to you.",
+      "caption": "Your hourly is lying to you.\n\nMost players count what they cashed out and forget the rest: tips, the drive, the food, and the sessions they \"forgot\" to write down.\n\nCount all of it and you know what the game actually pays you. That's the number to make decisions with.\n\nWhat's the cost you always leave out? Comment below.\n\n#poker #bankrollmanagement #livepoker #pokerlife",
+      "hashtags": [
+        "#poker",
+        "#bankrollmanagement",
+        "#livepoker",
+        "#pokerlife"
+      ],
+      "cta": "Comment the cost you always leave out",
+      "slides": [
+        {
+          "layout": "statement",
+          "kicker": "Bankroll",
+          "title": "Your hourly is\n*lying to you.*",
+          "body": "It only counts what you remember.",
+          "alt": "Title slide: Your hourly is lying to you. It only counts what you remember."
+        },
+        {
+          "layout": "list",
+          "kicker": "What it leaves out",
+          "title": "Three things your\nhourly *forgets*",
+          "items": [
+            {
+              "title": "Tips",
+              "body": "They all come out of your win rate."
+            },
+            {
+              "title": "The cost of playing",
+              "body": "Gas, parking, food. They're part of the game."
+            },
+            {
+              "title": "The bad nights",
+              "body": "The sessions you skip logging count most."
+            }
+          ],
+          "alt": "Slide listing three things your hourly forgets: tips, the cost of playing like gas, parking and food, and the bad sessions you skip writing down."
+        },
+        {
+          "layout": "cta",
+          "title": "Know your\nreal hourly.",
+          "body": "Stackd keeps tips and expenses separate from results.\nComing soon to the App Store.",
+          "alt": "Closing slide with the Stackd logo: Know your real hourly. Stackd keeps tips and expenses separate from results. Coming soon to the App Store."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "category": "meme",
+      "audience": "Anyone who has played poker",
+      "format": "single",
+      "dueAt": "2026-11-20T18:30:00-05:00",
+      "hook": "You fold 7-2. The flop comes 7-7-2.",
+      "caption": "You fold 7-2. The flop comes 7-7-2. Every time. 🙃\n\nIt still wasn't a hand to play. Good folds don't stop being good because of one flop.\n\nTag the friend who still talks about the full house they \"would have had\".\n\n#poker #pokermemes #pokerlife #texasholdem",
+      "hashtags": [
+        "#poker",
+        "#pokermemes",
+        "#pokerlife",
+        "#texasholdem"
+      ],
+      "cta": "Tag a friend",
+      "slides": [
+        {
+          "layout": "cover",
+          "kicker": "Me after folding 7-2",
+          "title": "\"I *knew* that flop\nwas coming.\"",
+          "cards": [
+            "7h",
+            "2c"
+          ],
+          "sub": "It was still a fold.",
+          "alt": "Meme graphic: Me after folding seven-two: 'I knew that flop was coming.' A seven of hearts and two of clubs below it, with the line 'It was still a fold.'"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "category": "education",
+      "audience": "Cash-game players who call too many 3-bets",
+      "format": "reel",
+      "dueAt": "2026-11-21T12:00:00-05:00",
+      "hook": "You open, they 3-bet. Ask these three questions before you call.",
+      "caption": "You open, they 3-bet. Before you call, ask three questions.\n\n• Where am I? Calling out of position is harder, so many players 4-bet or fold more there.\n• Who is it? A tight player's 3-bet is usually strong. Fold more of your marginal hands.\n• What's my hand? Pairs and suited hands play better in a 3-bet pot than offsuit hands that are often dominated.\n\nStarting points, not laws. Save it for your next session.\n\n#poker #pokerstrategy #cashgame #pokertips",
+      "hashtags": [
+        "#poker",
+        "#pokerstrategy",
+        "#cashgame",
+        "#pokertips"
+      ],
+      "cta": "Save for your next session",
+      "coverAlt": "Reel cover: Facing a 3-bet? Three questions to ask before you call.",
+      "reel": {
+        "layout": "steps",
+        "kicker": "Facing a 3-bet",
+        "title": "Ask *three things*\nbefore you call.",
+        "steps": [
+          {
+            "title": "Where am I?",
+            "body": "Out of position is harder.\nMany players *4-bet or fold* more there."
+          },
+          {
+            "title": "Who is it?",
+            "body": "A tight player's 3-bet is usually strong.\n*Fold more* marginal hands."
+          },
+          {
+            "title": "What's my hand?",
+            "body": "Pairs and *suited hands* play better than offsuit hands that get dominated."
+          }
+        ],
+        "outro": {
+          "title": "Train the spot\nin Stackd.",
+          "body": "Exploit drills · coming soon to the App Store"
+        }
+      }
+    },
+    {
+      "id": "p7",
+      "category": "engagement",
+      "audience": "The whole poker community",
+      "format": "single",
+      "dueAt": "2026-11-22T12:00:00-05:00",
+      "hook": "Be honest. What's your biggest leak?",
+      "caption": "Be honest. What's your biggest leak?\n\nA. Tilting after a bad beat\nB. Playing way too long\nC. Calling too much preflop\nD. Not tracking results\n\nDrop your letter in the comments. No judgment, we've all got one. ♠\n\n#poker #pokerlife #pokermindset #pokerplayer",
+      "hashtags": [
+        "#poker",
+        "#pokerlife",
+        "#pokermindset",
+        "#pokerplayer"
+      ],
+      "cta": "Comment A, B, C or D",
+      "slides": [
+        {
+          "layout": "question",
+          "kicker": "Be honest",
+          "title": "What's your\n*biggest leak*?",
+          "options": [
+            "Tilting after a bad beat",
+            "Playing way too long",
+            "Calling too much preflop",
+            "Not tracking results"
+          ],
+          "sub": "Comment your letter.",
+          "alt": "Poll graphic: What's your biggest leak? Options: A tilting after a bad beat, B playing way too long, C calling too much preflop, D not tracking results."
+        }
+      ]
+    }
+  ]
+}
