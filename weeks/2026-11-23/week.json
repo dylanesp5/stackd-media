@@ -1,0 +1,345 @@
+{
+  "week": "2026-11-23",
+  "posts": [
+    {
+      "id": "p1",
+      "category": "education",
+      "audience": "Newer cash-game players who play any two suited cards",
+      "format": "carousel",
+      "dueAt": "2026-11-23T19:00:00-05:00",
+      "hook": "Suited isn't a reason to play a hand.",
+      "caption": "Suited isn't a reason to play a hand.\n\nBeing suited adds only a few percentage points of equity. You flop a flush less than 1 time in 100. And when a low flush does come in, it can still lose to a bigger one.\n\nSuited helps hands that were already worth playing: suited aces, suited connectors, suited broadways. It doesn't rescue J-3 under the gun. A common starting point: judge the hand first, then let suited tip close calls.\n\nSave this for your next session.\n\n#poker #pokerstrategy #preflop #texasholdem",
+      "hashtags": [
+        "#poker",
+        "#pokerstrategy",
+        "#preflop",
+        "#texasholdem"
+      ],
+      "cta": "Save for your next session",
+      "slides": [
+        {
+          "layout": "cover",
+          "kicker": "Preflop myths",
+          "title": "\"But it's\n*suited.*\"",
+          "cards": [
+            "Jh",
+            "3h"
+          ],
+          "sub": "Not a reason to play it.",
+          "alt": "Title slide: But it's suited. A jack of hearts and three of hearts below it, with the line 'Not a reason to play it.'"
+        },
+        {
+          "layout": "list",
+          "kicker": "What suited really adds",
+          "title": "Less than\n*you think*",
+          "items": [
+            {
+              "title": "A few points of equity",
+              "body": "Nice to have. Not enough to turn a bad hand into a good one."
+            },
+            {
+              "title": "Flushes are rare",
+              "body": "You flop one less than 1 time in 100."
+            },
+            {
+              "title": "Low flushes lose",
+              "body": "When your small flush comes in, a bigger one can be waiting."
+            }
+          ],
+          "alt": "Slide listing what suited cards really add: only a few percentage points of equity, flopping a flush less than 1 time in 100, and low flushes that can lose to bigger ones."
+        },
+        {
+          "layout": "compare",
+          "kicker": "In practice",
+          "title": "Where suited\n*actually helps*",
+          "left": {
+            "label": "Still a fold",
+            "items": [
+              "J-3 suited under the gun",
+              "Low gappers out of position",
+              "Any two \"because flush\""
+            ]
+          },
+          "right": {
+            "label": "Suited helps",
+            "items": [
+              "Suited aces",
+              "Suited connectors in position",
+              "Suited broadways"
+            ]
+          },
+          "alt": "Comparison slide: still a fold for jack-three suited under the gun, low gappers out of position and any two suited cards; suited helps with suited aces, suited connectors in position and suited broadway hands."
+        },
+        {
+          "layout": "cta",
+          "title": "Know which hands\nmake the chart.",
+          "body": "Preflop trainer in Stackd.\nComing soon to the App Store.",
+          "alt": "Closing slide with the Stackd logo: Know which hands make the chart. Preflop trainer in Stackd. Coming soon to the App Store, stackdpoker.app."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "category": "meme",
+      "audience": "Players heading home for Thanksgiving",
+      "format": "reel",
+      "dueAt": "2026-11-24T19:30:00-05:00",
+      "hook": "Every family has the Thanksgiving card game.",
+      "caption": "Every family has the Thanksgiving card game. Every family has the uncle who \"basically plays professionally.\"\n\nPlay for fun, keep the stakes friendly, and save the hand stories for after the pie. 🥧\n\nTag the cousin who's already practicing his poker face.\n\n#poker #pokermemes #pokerlife #homegame",
+      "hashtags": [
+        "#poker",
+        "#pokermemes",
+        "#pokerlife",
+        "#homegame"
+      ],
+      "cta": "Tag a cousin",
+      "coverAlt": "Text conversation: Mom says the uncle wants to play cards after Thanksgiving dinner, and the player keeps asking poker questions while Mom says it's just for fun.",
+      "reel": {
+        "layout": "chat",
+        "kicker": "Thanksgiving",
+        "title": "Cards after *dinner*?",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Mom",
+            "text": "Your uncle wants to play cards after dinner"
+          },
+          {
+            "from": "me",
+            "text": "What's the game"
+          },
+          {
+            "from": "them",
+            "name": "Mom",
+            "text": "Poker. It's just for fun"
+          },
+          {
+            "from": "me",
+            "text": "Is he still raising every hand"
+          },
+          {
+            "from": "them",
+            "name": "Mom",
+            "text": "He says he's \"basically a pro\" now"
+          },
+          {
+            "from": "me",
+            "text": "Save me a seat to his left"
+          }
+        ],
+        "outro": {
+          "title": "Track the\n*home game* too.",
+          "body": "Session tracking in Stackd · coming soon"
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "category": "feature",
+      "audience": "Players who tell hand stories and want to show them instead",
+      "format": "carousel",
+      "dueAt": "2026-11-25T19:00:00-05:00",
+      "hook": "Stop telling the hand. Replay it.",
+      "caption": "Stop telling the hand. Replay it.\n\nIn Stackd you record a hand with taps, street by street, and the pot and result are worked out for you. Then replay it on a table step by step, or share it as text or a replay video.\n\nPost it for friends and they can replay it and comment on what you should have done.\n\nComing soon to the App Store. Link in bio. Tag the friend who needs to see that river.\n\n#poker #pokerapp #pokerhands #livepoker",
+      "hashtags": [
+        "#poker",
+        "#pokerapp",
+        "#pokerhands",
+        "#livepoker"
+      ],
+      "cta": "Tag a friend, follow for launch",
+      "slides": [
+        {
+          "layout": "statement",
+          "kicker": "Hands in Stackd",
+          "title": "Stop telling\nthe hand.\n*Replay it.*",
+          "body": "Record it in taps. Show it street by street.",
+          "alt": "Title slide: Stop telling the hand. Replay it. Record it in taps, show it street by street."
+        },
+        {
+          "layout": "screenshot",
+          "kicker": "Step 1",
+          "title": "Tap *Save a Hand*",
+          "screenshot": "home",
+          "crop": "bottom",
+          "alt": "Screenshot of the Stackd home screen with the Start Live, Log Session and Save a Hand buttons."
+        },
+        {
+          "layout": "screenshot",
+          "kicker": "Step 2 · street by street",
+          "title": "*Replay* it",
+          "screenshot": "replay",
+          "alt": "Screenshot of a hand replay in Stackd: king-queen of hearts on the button against the cutoff, flop queen-eight-three, with play controls and a Make a Video button."
+        },
+        {
+          "layout": "statement",
+          "kicker": "Then share it",
+          "title": "As text or\na *replay video.*",
+          "body": "Post it for friends and they can\nreplay it and comment.",
+          "alt": "Slide reading: Share it as text or a replay video. Post it for friends and they can replay it and comment."
+        },
+        {
+          "layout": "cta",
+          "title": "Show the hand.\nDon't just tell it.",
+          "body": "Hand replays in Stackd.\nComing soon to the App Store.",
+          "alt": "Closing slide with the Stackd logo: Show the hand, don't just tell it. Hand replays in Stackd. Coming soon to the App Store."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "category": "mental-game",
+      "audience": "Live players who stay in sessions too long",
+      "format": "carousel",
+      "dueAt": "2026-11-26T18:30:00-05:00",
+      "hook": "Knowing when to stand up is a skill.",
+      "caption": "Knowing when to stand up is a skill.\n\nFour signs the session is over, whatever the clock says:\n• You're tired and missing things\n• You're stuck and want it back tonight\n• The game got tougher than you\n• You stopped paying attention to the table\n\nThe game will run again tomorrow. Which one keeps you in your seat? Comment below.\n\n#poker #pokermindset #livepoker #bankrollmanagement",
+      "hashtags": [
+        "#poker",
+        "#pokermindset",
+        "#livepoker",
+        "#bankrollmanagement"
+      ],
+      "cta": "Comment the one that keeps you in your seat",
+      "slides": [
+        {
+          "layout": "statement",
+          "kicker": "Mental game",
+          "title": "Knowing when\nto stand up\n*is a skill.*",
+          "body": "The game runs again tomorrow.",
+          "alt": "Title slide: Knowing when to stand up is a skill. The game runs again tomorrow."
+        },
+        {
+          "layout": "list",
+          "kicker": "Time to go",
+          "title": "Four signs the\nsession is *over*",
+          "items": [
+            {
+              "title": "You're tired",
+              "body": "You start missing bets and reads."
+            },
+            {
+              "title": "You want it back tonight",
+              "body": "Stuck is not a reason to stay."
+            },
+            {
+              "title": "The game got tougher",
+              "body": "The players you came for left."
+            },
+            {
+              "title": "You stopped watching",
+              "body": "Phone out, head somewhere else."
+            }
+          ],
+          "alt": "Slide listing four signs a poker session is over: you're tired and missing things, you want your losses back tonight, the game got tougher, and you stopped paying attention."
+        },
+        {
+          "layout": "cta",
+          "title": "See when you\nplay your best.",
+          "body": "Live timer with breaks and results by session in Stackd.\nComing soon to the App Store.",
+          "alt": "Closing slide with the Stackd logo: See when you play your best. Live timer with breaks and results by session in Stackd. Coming soon to the App Store."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "category": "meme",
+      "audience": "Anyone who has played poker",
+      "format": "single",
+      "dueAt": "2026-11-27T18:30:00-05:00",
+      "hook": "Pocket aces: a favorite, not a guarantee.",
+      "caption": "Pocket aces: a favorite, not a guarantee. 🙃\n\nThe best starting hand in hold'em still loses sometimes. That's poker, not a curse.\n\nTag the friend who still talks about the time their aces got cracked.\n\n#poker #pokermemes #pokerlife #texasholdem",
+      "hashtags": [
+        "#poker",
+        "#pokermemes",
+        "#pokerlife",
+        "#texasholdem"
+      ],
+      "cta": "Tag a friend",
+      "slides": [
+        {
+          "layout": "cover",
+          "kicker": "Me with pocket aces",
+          "title": "\"No way I\n*lose* this.\"",
+          "cards": [
+            "As",
+            "Ah"
+          ],
+          "sub": "A favorite, not a guarantee.",
+          "alt": "Meme graphic: Me with pocket aces: 'There's no way I lose this.' An ace of spades and ace of hearts below it, with the line 'A favorite, not a guarantee.'"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "category": "education",
+      "audience": "Cash-game players who fold too much or call too much from the big blind",
+      "format": "reel",
+      "dueAt": "2026-11-28T12:00:00-05:00",
+      "hook": "Defending the big blind starts with the price.",
+      "caption": "Defending the big blind starts with the price.\n\n• Count it. The button opens to 2.5 BB and the small blind folds: you call 1.5 BB to win 5.5 BB, so you need about 27% equity.\n• Check who opened. Late-position opens are wider, so you can defend wider against them.\n• Remember you're out of position. You won't always realize your equity, so suited and connected hands do better than weak offsuit ones.\n\nStarting points, not laws. Save it for your next session.\n\n#poker #pokerstrategy #cashgame #pokertips",
+      "hashtags": [
+        "#poker",
+        "#pokerstrategy",
+        "#cashgame",
+        "#pokertips"
+      ],
+      "cta": "Save for your next session",
+      "coverAlt": "Reel cover: Defending the big blind, three things to check before you call.",
+      "reel": {
+        "layout": "steps",
+        "kicker": "Big blind defense",
+        "title": "Check *three things*\nbefore you call.",
+        "steps": [
+          {
+            "title": "Count the price",
+            "body": "Button opens 2.5 BB, small blind folds.\nCall 1.5 to win 5.5: you need about *27%*."
+          },
+          {
+            "title": "Check who opened",
+            "body": "Late-position opens are wider.\nYou can *defend wider* against them."
+          },
+          {
+            "title": "You're out of position",
+            "body": "*Suited and connected* hands play better than weak offsuit ones."
+          }
+        ],
+        "outro": {
+          "title": "Train the spot\nin Stackd.",
+          "body": "Preflop trainer · coming soon to the App Store"
+        }
+      }
+    },
+    {
+      "id": "p7",
+      "category": "engagement",
+      "audience": "The whole poker community",
+      "format": "single",
+      "dueAt": "2026-11-29T12:00:00-05:00",
+      "hook": "How long is your usual session?",
+      "caption": "How long is your usual session?\n\nA. Under 2 hours\nB. 2 to 4 hours\nC. 4 to 6 hours\nD. Until the game breaks\n\nDrop your letter in the comments. ♠\n\n#poker #pokerlife #livepoker #pokerplayer",
+      "hashtags": [
+        "#poker",
+        "#pokerlife",
+        "#livepoker",
+        "#pokerplayer"
+      ],
+      "cta": "Comment A, B, C or D",
+      "slides": [
+        {
+          "layout": "question",
+          "kicker": "Be honest",
+          "title": "How long is your\n*usual session*?",
+          "options": [
+            "Under 2 hours",
+            "2 to 4 hours",
+            "4 to 6 hours",
+            "Until the game breaks"
+          ],
+          "sub": "Comment your letter.",
+          "alt": "Poll graphic: How long is your usual session? Options: A under 2 hours, B 2 to 4 hours, C 4 to 6 hours, D until the game breaks."
+        }
+      ]
+    }
+  ]
+}

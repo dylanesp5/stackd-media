@@ -1,0 +1,164 @@
+{
+  "p1": {
+    "version": 1,
+    "type": "carousel",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p1-v1-1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p1-v1-1.png",
+        "alt": "Title slide: But it's suited. A jack of hearts and three of hearts below it, with the line 'Not a reason to play it.'",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p1-v1-1.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p1-v1-2.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p1-v1-2.png",
+        "alt": "Slide listing what suited cards really add: only a few percentage points of equity, flopping a flush less than 1 time in 100, and low flushes that can lose to bigger ones.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p1-v1-2.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p1-v1-3.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p1-v1-3.png",
+        "alt": "Comparison slide: still a fold for jack-three suited under the gun, low gappers out of position and any two suited cards; suited helps with suited aces, suited connectors in position and suited broadway hands.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p1-v1-3.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p1-v1-4.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p1-v1-4.png",
+        "alt": "Closing slide with the Stackd logo: Know which hands make the chart. Preflop trainer in Stackd. Coming soon to the App Store, stackdpoker.app.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p1-v1-4.jpg"
+      }
+    ]
+  },
+  "p2": {
+    "version": 1,
+    "type": "reel",
+    "files": [
+      {
+        "kind": "video",
+        "path": "ig/2026-11-23/2026-11-23-p2-v1-reel.mp4",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p2-v1-reel.mp4",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p2-v1-reel.mp4"
+      }
+    ],
+    "cover": {
+      "path": "ig/2026-11-23/2026-11-23-p2-v1-cover.png",
+      "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p2-v1-cover.png",
+      "preview": "weeks/2026-11-23/.preview/2026-11-23-p2-v1-cover.jpg"
+    }
+  },
+  "p3": {
+    "version": 1,
+    "type": "carousel",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p3-v1-1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p3-v1-1.png",
+        "alt": "Title slide: Stop telling the hand. Replay it. Record it in taps, show it street by street.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p3-v1-1.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p3-v1-2.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p3-v1-2.png",
+        "alt": "Screenshot of the Stackd home screen with the Start Live, Log Session and Save a Hand buttons.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p3-v1-2.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p3-v1-3.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p3-v1-3.png",
+        "alt": "Screenshot of a hand replay in Stackd: king-queen of hearts on the button against the cutoff, flop queen-eight-three, with play controls and a Make a Video button.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p3-v1-3.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p3-v1-4.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p3-v1-4.png",
+        "alt": "Slide reading: Share it as text or a replay video. Post it for friends and they can replay it and comment.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p3-v1-4.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p3-v1-5.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p3-v1-5.png",
+        "alt": "Closing slide with the Stackd logo: Show the hand, don't just tell it. Hand replays in Stackd. Coming soon to the App Store.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p3-v1-5.jpg"
+      }
+    ]
+  },
+  "p4": {
+    "version": 1,
+    "type": "carousel",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p4-v1-1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p4-v1-1.png",
+        "alt": "Title slide: Knowing when to stand up is a skill. The game runs again tomorrow.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p4-v1-1.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p4-v1-2.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p4-v1-2.png",
+        "alt": "Slide listing four signs a poker session is over: you're tired and missing things, you want your losses back tonight, the game got tougher, and you stopped paying attention.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p4-v1-2.jpg"
+      },
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p4-v1-3.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p4-v1-3.png",
+        "alt": "Closing slide with the Stackd logo: See when you play your best. Live timer with breaks and results by session in Stackd. Coming soon to the App Store.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p4-v1-3.jpg"
+      }
+    ]
+  },
+  "p5": {
+    "version": 1,
+    "type": "single",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p5-v1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p5-v1.png",
+        "alt": "Meme graphic: Me with pocket aces: 'There's no way I lose this.' An ace of spades and ace of hearts below it, with the line 'A favorite, not a guarantee.'",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p5-v1.jpg"
+      }
+    ]
+  },
+  "p6": {
+    "version": 1,
+    "type": "reel",
+    "files": [
+      {
+        "kind": "video",
+        "path": "ig/2026-11-23/2026-11-23-p6-v1-reel.mp4",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p6-v1-reel.mp4",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p6-v1-reel.mp4"
+      }
+    ],
+    "cover": {
+      "path": "ig/2026-11-23/2026-11-23-p6-v1-cover.png",
+      "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p6-v1-cover.png",
+      "preview": "weeks/2026-11-23/.preview/2026-11-23-p6-v1-cover.jpg"
+    }
+  },
+  "p7": {
+    "version": 1,
+    "type": "single",
+    "files": [
+      {
+        "kind": "image",
+        "path": "ig/2026-11-23/2026-11-23-p7-v1.png",
+        "url": "https://raw.githubusercontent.com/dylanesp5/stackd-media/main/ig/2026-11-23/2026-11-23-p7-v1.png",
+        "alt": "Poll graphic: How long is your usual session? Options: A under 2 hours, B 2 to 4 hours, C 4 to 6 hours, D until the game breaks.",
+        "preview": "weeks/2026-11-23/.preview/2026-11-23-p7-v1.jpg"
+      }
+    ]
+  }
+}
