@@ -1,0 +1,363 @@
+{
+  "week": "2026-11-30",
+  "posts": [
+    {
+      "id": "p1",
+      "category": "education",
+      "audience": "Cash-game players who call raises with every small pair",
+      "format": "carousel",
+      "dueAt": "2026-11-30T19:00:00-05:00",
+      "hook": "Pocket fives are a flop hand.",
+      "caption": "Pocket fives are a flop hand.\n\nYou flop a set about 12% of the time, roughly 1 flop in 8. The rest of the time you're usually looking at overcards and letting it go. So when you do hit, the set has to pay for all the misses.\n\nThat's why stack depth matters. A common starting point: call a raise to set mine when the effective stacks are at least 15 to 20 times the price of the call. Short stacks or a big 3-bet? Usually a fold.\n\nSave this for your next session. Do you call with small pairs, or let them go?\n\n#poker #pokerstrategy #cashgame #texasholdem",
+      "hashtags": [
+        "#poker",
+        "#pokerstrategy",
+        "#cashgame",
+        "#texasholdem"
+      ],
+      "cta": "Save this, and comment how you play small pairs",
+      "slides": [
+        {
+          "layout": "cover",
+          "kicker": "Small pairs",
+          "title": "Pocket fives\nare a *flop* hand.",
+          "cards": [
+            "5h",
+            "5c"
+          ],
+          "sub": "Hit a set, or let it go.",
+          "alt": "Title slide: Pocket fives are a flop hand. A five of hearts and five of clubs below it, with the line 'Hit a set, or let it go.'"
+        },
+        {
+          "layout": "list",
+          "kicker": "The math",
+          "title": "Why stack depth\n*matters*",
+          "items": [
+            {
+              "title": "You flop a set about 12% of the time",
+              "body": "Roughly 1 flop in 8. Most of the time, you miss."
+            },
+            {
+              "title": "When you miss, you usually let it go",
+              "body": "Without a set, a small pair is hard to play after the flop."
+            },
+            {
+              "title": "When you hit, you need to get paid",
+              "body": "The set has to win back everything the misses cost."
+            }
+          ],
+          "alt": "Slide explaining why stack depth matters with small pairs: you flop a set about 12 percent of the time, you usually let the hand go when you miss, and the set has to win enough to pay for the misses."
+        },
+        {
+          "layout": "compare",
+          "kicker": "A common starting point",
+          "title": "Set mine when\nstacks are *deep*",
+          "left": {
+            "label": "Usually fold",
+            "items": [
+              "Short stacks",
+              "A big 3-bet to call",
+              "A tight player who won't pay"
+            ]
+          },
+          "right": {
+            "label": "Good spot",
+            "items": [
+              "Stacks 15 to 20× the call",
+              "A small raise to call",
+              "A player who pays off big hands"
+            ]
+          },
+          "alt": "Comparison slide: usually fold small pairs with short stacks, against a big 3-bet or against a tight player; a good spot is stacks 15 to 20 times the call, a small raise and a player who pays off big hands."
+        },
+        {
+          "layout": "cta",
+          "title": "Know which pairs\nto play where.",
+          "body": "Preflop ranges in Stackd.\nComing soon to the App Store.",
+          "pill": "stackdpoker.app",
+          "alt": "Closing slide with the Stackd logo: Know which pairs to play where. Preflop ranges in Stackd. Coming soon to the App Store, stackdpoker.app."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "category": "meme",
+      "audience": "Regular live players",
+      "format": "reel",
+      "dueAt": "2026-12-01T19:30:00-05:00",
+      "hook": "Two hours card dead at the softest table in the room.",
+      "caption": "Two hours card dead at the softest table in the room.\n\nIt happens to everyone. Folding is still a decision, and over a few hundred hours the patient folds show up in your hourly.\n\nTag the friend who starts playing 9-3 offsuit after an hour of nothing. ♠\n\n#poker #pokermemes #livepoker #pokerlife",
+      "hashtags": [
+        "#poker",
+        "#pokermemes",
+        "#livepoker",
+        "#pokerlife"
+      ],
+      "cta": "Tag a friend",
+      "coverAlt": "Text conversation titled 'Card dead for two hours': a friend asks how the game is going and a poker player explains he hasn't played a hand in two hours but won't leave because the table is soft.",
+      "reel": {
+        "layout": "chat",
+        "kicker": "The group chat",
+        "title": "*Card dead*\nfor two hours",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Friend",
+            "text": "How's the game?"
+          },
+          {
+            "from": "me",
+            "text": "Haven't played a hand in 2 hours"
+          },
+          {
+            "from": "them",
+            "name": "Friend",
+            "text": "So leave?"
+          },
+          {
+            "from": "me",
+            "text": "Can't. Table is soft"
+          },
+          {
+            "from": "them",
+            "name": "Friend",
+            "text": "Then play something"
+          },
+          {
+            "from": "me",
+            "text": "Just got 9-3 offsuit. Again"
+          },
+          {
+            "from": "them",
+            "name": "Friend",
+            "text": "And?"
+          },
+          {
+            "from": "me",
+            "text": "Folded. Discipline 🧘"
+          }
+        ],
+        "outro": {
+          "title": "Patience is part\nof the hourly.",
+          "body": "Stackd · coming soon"
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "category": "feature",
+      "audience": "Players who know the charts and want to adjust to the people at their table",
+      "format": "carousel",
+      "dueAt": "2026-12-02T19:00:00-05:00",
+      "hook": "The chart is the start. The player is the rest.",
+      "caption": "The chart is where you start. The player in front of you is where you adjust.\n\nStackd's exploit drills put you in a spot against a type of player: tight, loose or sticky. Here a loose opener raises under the gun and you're in the big blind with ace-ten suited. Same cards as always, different opponent. What changes?\n\nStackd is coming soon to iPhone. Follow @stackdpokerapp so you don't miss launch, or see stackdpoker.app (link in bio).\n\n#poker #pokerstrategy #pokertraining #cashgame",
+      "hashtags": [
+        "#poker",
+        "#pokerstrategy",
+        "#pokertraining",
+        "#cashgame"
+      ],
+      "cta": "Follow for launch",
+      "slides": [
+        {
+          "layout": "statement",
+          "kicker": "Exploit drills",
+          "title": "The chart is\nthe start.\n*The player*\nis the rest.",
+          "body": "Train what changes against tight, loose and sticky players.",
+          "alt": "Title slide: The chart is the start, the player is the rest. Train what changes against tight, loose and sticky players."
+        },
+        {
+          "layout": "screenshot",
+          "kicker": "Exploit drill",
+          "title": "*Read* the player",
+          "screenshot": "exploit",
+          "crop": "bottom",
+          "alt": "Screenshot of a Stackd exploit drill: a loose under-the-gun player raises to 2.5 big blinds and you hold ace-ten of clubs in the big blind, with Fold, Call, 3-Bet and All-in buttons."
+        },
+        {
+          "layout": "list",
+          "kicker": "A common starting point",
+          "title": "Three players,\nthree *adjustments*",
+          "items": [
+            {
+              "title": "Tight",
+              "body": "Their raises mean more. Respect them, and steal their blinds."
+            },
+            {
+              "title": "Loose",
+              "body": "Their range is wider. Play back more, value bet thinner."
+            },
+            {
+              "title": "Sticky",
+              "body": "They call too much. Bluff less, bet your good hands bigger."
+            }
+          ],
+          "alt": "Slide listing three common adjustments: against tight players respect their raises and steal their blinds, against loose players play back more and value bet thinner, against sticky players bluff less and bet good hands bigger."
+        },
+        {
+          "layout": "cta",
+          "title": "Play the player,\nnot just the chart.",
+          "body": "Exploit drills in Stackd.\nComing soon to the App Store.",
+          "pill": "stackdpoker.app",
+          "alt": "Closing slide with the Stackd logo: Play the player, not just the chart. Exploit drills in Stackd. Coming soon to the App Store, stackdpoker.app."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "category": "bankroll",
+      "audience": "Players thinking about moving up in stakes",
+      "format": "carousel",
+      "dueAt": "2026-12-03T19:00:00-05:00",
+      "hook": "Moving up isn't the risk. Having no way back down is.",
+      "caption": "Moving up isn't the risk. Moving up with no way back down is.\n\nA shot with a plan looks like this:\n\n• Decide how many buy-ins you'll risk at the new stakes before you sit\n• If they're gone, move back down. No debate\n• Moving down isn't failing, it's the plan working\n• Judge the new stakes on lots of hours, not one night\n\nStackd shows your results by stakes, so you can see how a shot really went. Coming soon to iPhone.\n\nEver taken a shot that went wrong? What did you learn?\n\n#poker #bankrollmanagement #pokermindset #cashgame",
+      "hashtags": [
+        "#poker",
+        "#bankrollmanagement",
+        "#pokermindset",
+        "#cashgame"
+      ],
+      "cta": "Comment your shot-taking story",
+      "slides": [
+        {
+          "layout": "statement",
+          "kicker": "Bankroll",
+          "title": "Moving up\nisn't the risk.\n*No way back\ndown* is.",
+          "titleSize": 96,
+          "alt": "Title slide: Moving up isn't the risk. No way back down is."
+        },
+        {
+          "layout": "list",
+          "kicker": "Take a shot with a plan",
+          "title": "Four rules before\nyou *move up*",
+          "items": [
+            {
+              "title": "Set the shot size first",
+              "body": "Decide how many buy-ins you'll risk before you sit."
+            },
+            {
+              "title": "Set the line back down",
+              "body": "Lose those buy-ins, return to your usual stakes."
+            },
+            {
+              "title": "Move down without ego",
+              "body": "It's the plan working, not a failure."
+            },
+            {
+              "title": "Judge it on hours",
+              "body": "One night at new stakes tells you very little."
+            }
+          ],
+          "alt": "Slide listing four rules for moving up: set the shot size first, set the line to move back down, move down without ego, and judge the new stakes on many hours rather than one night."
+        },
+        {
+          "layout": "cta",
+          "title": "Know your results\nat every stake.",
+          "body": "Results by stakes in Stackd.\nComing soon to the App Store.",
+          "pill": "stackdpoker.app",
+          "alt": "Closing slide with the Stackd logo: Know your results at every stake. Results by stakes in Stackd. Coming soon to the App Store, stackdpoker.app."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "category": "meme",
+      "audience": "Anyone who has played poker",
+      "format": "single",
+      "dueAt": "2026-12-04T18:30:00-05:00",
+      "hook": "Pocket jacks: great hand, right up until the flop.",
+      "caption": "Pocket jacks: a great hand, right up until the flop. 😅\n\nMore than half the time a queen, king or ace shows up on the flop. Still a strong hand, just not one to marry.\n\nTag the friend who still can't fold jacks.\n\n#poker #pokermemes #pokerlife #pokerplayer",
+      "hashtags": [
+        "#poker",
+        "#pokermemes",
+        "#pokerlife",
+        "#pokerplayer"
+      ],
+      "cta": "Tag a friend",
+      "slides": [
+        {
+          "layout": "cover",
+          "kicker": "Pocket jacks",
+          "title": "Every flop has\nan *overcard*.",
+          "cards": [
+            "Js",
+            "Jd"
+          ],
+          "sub": "Still a good hand. Still stressful.",
+          "alt": "Meme graphic: Pocket jacks: every flop has an overcard. A jack of spades and jack of diamonds below it, with the line 'Still a good hand. Still stressful.'"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "category": "education",
+      "audience": "Live cash players who limp behind limpers",
+      "format": "reel",
+      "dueAt": "2026-12-05T12:00:00-05:00",
+      "hook": "Someone limps in front of you. Now what?",
+      "caption": "Someone limps in front of you. Limping behind is the easy option, and often not the best one.\n\nA common starting point in cash games:\n• Raise to about 4 BB, plus 1 BB for each extra limper\n• Live games often go a bit bigger\n• Hands too weak to raise are often folds\n\nLimpers tend to hold weaker hands, and a raise can win the pot right away or get you heads-up with the lead.\n\nStarting points, not laws. Save it for your next session.\n\n#poker #pokerstrategy #cashgame #pokertips",
+      "hashtags": [
+        "#poker",
+        "#pokerstrategy",
+        "#cashgame",
+        "#pokertips"
+      ],
+      "cta": "Save for your next session",
+      "coverAlt": "Reel cover: Someone limps. Now what? Three quick steps for playing against a limper.",
+      "reel": {
+        "layout": "steps",
+        "kicker": "Quick fix",
+        "title": "Someone limps.\nNow *what*?",
+        "steps": [
+          {
+            "title": "Raise, don't limp behind",
+            "body": "A raise can take the pot now, or play it *heads-up* with the lead."
+          },
+          {
+            "title": "Size it up",
+            "body": "A common starting point: about *4 BB*, plus *1 BB* per extra limper."
+          },
+          {
+            "title": "Fold the rest",
+            "body": "Hands too weak to raise are often folds."
+          }
+        ],
+        "outro": {
+          "title": "Train your ranges\nwith Stackd.",
+          "body": "Coming soon to the App Store"
+        }
+      }
+    },
+    {
+      "id": "p7",
+      "category": "engagement",
+      "audience": "The whole poker community",
+      "format": "single",
+      "dueAt": "2026-12-06T12:00:00-05:00",
+      "hook": "Where do you play most?",
+      "caption": "Where do you play most?\n\nA. Home game\nB. Casino or card room\nC. Online\nD. A bit of everything\n\nDrop your letter in the comments. ♠\n\n#poker #pokerlife #livepoker #pokerplayer",
+      "hashtags": [
+        "#poker",
+        "#pokerlife",
+        "#livepoker",
+        "#pokerplayer"
+      ],
+      "cta": "Comment A, B, C or D",
+      "slides": [
+        {
+          "layout": "question",
+          "kicker": "Quick poll",
+          "title": "Where do you\nplay *most*?",
+          "options": [
+            "Home game",
+            "Casino or card room",
+            "Online",
+            "A bit of everything"
+          ],
+          "sub": "Comment your letter.",
+          "alt": "Poll graphic: Where do you play most? Options: A home game, B casino or card room, C online, D a bit of everything."
+        }
+      ]
+    }
+  ]
+}
